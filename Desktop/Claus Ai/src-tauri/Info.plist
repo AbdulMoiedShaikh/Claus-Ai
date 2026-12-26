@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>NSMicrophoneUsageDescription</key>
+  <string>Claus AI uses your microphone only when you click the mic button to transcribe a voice command. Audio is never recorded on launch or retained on disk.</string>
+  <key>NSAppleEventsUsageDescription</key>
+  <string>Claus AI uses Automation to quit apps, close matching browser tabs, close file windows, or perform a confirmed macOS shutdown.</string>
+</dict>
+</plist>
