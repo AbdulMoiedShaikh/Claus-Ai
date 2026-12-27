@@ -1,0 +1,15 @@
+.env
+.env.*
+.venv/
+.venv-app/
+__pycache__/
+*.pyc
+*.pyo
+*.pkl
+*.tmp
+.pytest_cache/
+frontend/node_modules/
+frontend/dist/
+src-tauri/target/
+src-tauri/gen/
+.DS_Store
